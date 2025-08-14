@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education hub</title>
+    <link rel="stylesheet" href="index.css">
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="container">
+        <div id="page">
+            <div id="login" class="animate__animated animate__flipInY" >
+                <H1 align="center">Login</H1>
+                <form id="login_frm" autocomplete="off">
+                    <input type="email" placeholder="Email id" id="login_email" required="required">
+
+                    <small id="login_email_warning"> <i class="fa-duotone fa-solid fa-triangle-exclamation"></i> Email id not register</small>
+                    
+                    <input type="password" placeholder="password" id="login_password"  required="required
+                    " >
+
+                    <small id="login_password_warning"> <i class="fa-duotone fa-solid fa-triangle-exclamation"></i> Incorrect password</small>
+
+                    <button type="submit" id="login_btn"> Login</button>
+                </form>
+
+                <p>Don't have an account? <span id="signup_link">Sign up</span></p>
+
+            </div>
+            <div id="signup" class="animate__animated animate__flipInY">
+                <H1 align="center">Sign up</H1>
+                <form id="signup_frm" autocomplete="off" >
+                <input type="name" required="required" placeholder="name" id="username">
+                <input type="email" required="required" placeholder="email" id="email">
+                <small id="email_notice"> <i class="fa-duotone fa-solid fa-triangle-exclamation"></i> Email id Already exist...</small>
+                <input type="number" required="required" placeholder="phone no."  name="" id="phone">
+                <input type="password" placeholder="password" required="required" id="password">
+                <button type="submit" id="signup_btn"> Sign up</button>
+            </form>
+
+            <p>Already have an account? <span id="login_link">Login</span></p>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="loginjs.js"></script>
+    <script src="loginsignup.js"></script>
+</body>
+</html>

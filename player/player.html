@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="indexplayer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/svg-with-js.min.css" integrity="sha512-Nef0t+7fHdqSdK0uHHjJtjErpW8dJocz9vz2btqXLK9dVQEB3OdnufZ7lO4dQJJb1BvIhGScbk87vm5Z0OTezw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div id="left">
+        <video controls="controls" id="video_player">
+            <source src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4">
+        </video>
+        <div id="progress_box">
+            <div id="progress_bar"></div>
+        </div>
+        <div id="control">
+            <div id="timing">
+                <p id="v_timing">15:00/30:00</p>
+            </div>
+            <div id="playtool">
+
+                <img src="left.svg" id="leftbtn">
+                <img src="play.svg" id="play_btn" class="playbtn">
+                <img src="pause.svg" id="pause" class="pause">
+
+                <img src="right.svg" id="rightbtn">
+            </div>   
+                
+
+                <!-- <i class="fa-solid fa-play" id="play_btn"></i> --> 
+                <!-- <FontAwesomeIcon icon="fa-solid fa-play" /> -->
+                    <div id="othertool">
+                <img src="volume.svg" id="volume">
+                <img src="settings.svg" id="setting" >
+                <img src="sreen.svg" id="screen" >
+                
+
+            
+
+        </div>
+
+
+    </div>
+    <div id="right" ></div>
+
+
+    <script src="players.js"></script>
+</body>
+</html>
+  
